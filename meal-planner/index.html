@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan your Greggs order: add items to see the total price and calories, set a budget or calorie limit, and find combinations that fit.">
+    <link rel="canonical" href="https://greggs-menu.com/meal-planner/">
+    <title>Greggs Meal Planner | Calorie &amp; Price Calculator</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="greggs-menu.com">
+    <meta property="og:title" content="Greggs Meal Planner | Calorie &amp; Price Calculator">
+    <meta property="og:description" content="Plan your Greggs order: add items to see the total price and calories, set a budget or calorie limit, and find combinations that fit.">
+    <meta property="og:url" content="https://greggs-menu.com/meal-planner/">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://greggs-menu.com/"}, {"@type": "ListItem", "position": 2, "name": "Meal Planner", "item": "https://greggs-menu.com/meal-planner/"}]}</script>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="dHbRcGBq8p7KiLd06URWRg" async></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6766680365418435"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">Greggs-<span>Menu</span>.com</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="../breakfast/">Breakfast</a></li>
+                        <li><a href="../bakes/">Bakes</a></li>
+                        <li><a href="../sandwiches/">Sandwiches</a></li>
+                        <li><a href="../sweet-treats/">Sweet Treats</a></li>
+                        <li><a href="../vegan/">Vegan</a></li>
+                        <li><a href="../prices/">Prices</a></li>
+                        <li><a href="../drinks/">Drinks</a></li>
+                        <li><a href="../locations/">Near Me</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Greggs Meal Planner</h1>
+            <p>Work out the price and calories of your order before you get to the counter</p>
+        </div>
+    </section>
+
+    <main>
+        <div class="container">
+            <div class="disclaimer">
+                <p><strong>Note:</strong> prices and calories come from our <a href="../prices/">price list</a>, last checked in November 2026. Prices vary by shop. Calorie figures are for guidance only; check in-store information if you have allergies or dietary requirements. Unofficial fan site, not affiliated with Greggs plc.</p>
+            </div>
+
+            <section class="content-section">
+                <h2>Build Your Greggs Order</h2>
+                <p>Add items to see the total cost and calories of your order. Set a budget or calorie limit and the list will grey out anything that would take you over. Handy for planning a lunch under £5, a breakfast under 500 kcal, or a group order for the office.</p>
+
+                <div class="mp-panel" id="mp-panel">
+                    <div class="mp-controls">
+                        <label>Budget (£) <input type="number" id="mp-budget" min="0" step="0.5" placeholder="No limit"></label>
+                        <label>Calorie limit <input type="number" id="mp-kcal" min="0" step="50" placeholder="No limit"></label>
+                        <label>Search <input type="search" id="mp-search" placeholder="e.g. chicken"></label>
+                    </div>
+                    <div class="mp-basket">
+                        <h3>Your order</h3>
+                        <ul id="mp-list"><li class="mp-empty">Nothing added yet.</li></ul>
+                        <p class="mp-total"><span id="mp-total-p">£0.00</span> &bull; <span id="mp-total-k">0 kcal</span></p>
+                        <p id="mp-remaining" class="mp-remaining"></p>
+                        <button type="button" id="mp-clear">Clear order</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>Menu Items</h2>
+                <h3>Breakfast</h3>
+                <div style="overflow-x:auto"><table class="mp-table"><thead><tr><th>Item</th><th>Price</th><th>Calories</th><th></th></tr></thead><tbody>
+<tr data-i="0"><td>Sausage Breakfast Roll</td><td>£2.75</td><td>377 kcal</td><td><button type="button" class="mp-add" data-i="0" aria-label="Add Sausage Breakfast Roll">Add</button></td></tr>
+<tr data-i="1"><td>Bacon and Sausage Breakfast Roll</td><td>£3.05</td><td>405 kcal</td><td><button type="button" class="mp-add" data-i="1" aria-label="Add Bacon and Sausage Breakfast Roll">Add</button></td></tr>
+<tr data-i="2"><td>Bacon and Omelette Breakfast Roll</td><td>£3.05</td><td>363 kcal</td><td><button type="button" class="mp-add" data-i="2" aria-label="Add Bacon and Omelette Breakfast Roll">Add</button></td></tr>
+<tr data-i="3"><td>Sausage and Omelette Breakfast Roll</td><td>£3.05</td><td>395 kcal</td><td><button type="button" class="mp-add" data-i="3" aria-label="Add Sausage and Omelette Breakfast Roll">Add</button></td></tr>
+<tr data-i="4"><td>Omelette Breakfast Roll</td><td>£2.75</td><td>352 kcal</td><td><button type="button" class="mp-add" data-i="4" aria-label="Add Omelette Breakfast Roll">Add</button></td></tr>
+<tr data-i="5"><td>Bacon Breakfast Roll</td><td>£2.75</td><td>321 kcal</td><td><button type="button" class="mp-add" data-i="5" aria-label="Add Bacon Breakfast Roll">Add</button></td></tr>
+<tr data-i="6"><td>Bacon Breakfast Baguette</td><td>£3.55</td><td>462 kcal</td><td><button type="button" class="mp-add" data-i="6" aria-label="Add Bacon Breakfast Baguette">Add</button></td></tr>
+<tr data-i="7"><td>Sausage Breakfast Baguette</td><td>£3.55</td><td>543 kcal</td><td><button type="button" class="mp-add" data-i="7" aria-label="Add Sausage Breakfast Baguette">Add</button></td></tr>
+<tr data-i="8"><td>Bacon and Sausage Breakfast Baguette</td><td>£3.90</td><td>550 kcal</td><td><button type="button" class="mp-add" data-i="8" aria-label="Add Bacon and Sausage Breakfast Baguette">Add</button></td></tr>
+<tr data-i="9"><td>Bacon and Omelette Breakfast Baguette</td><td>£3.90</td><td>504 kcal</td><td><button type="button" class="mp-add" data-i="9" aria-label="Add Bacon and Omelette Breakfast Baguette">Add</button></td></tr>
+<tr data-i="10"><td>Sausage and Omelette Breakfast Baguette</td><td>£3.90</td><td>557 kcal</td><td><button type="button" class="mp-add" data-i="10" aria-label="Add Sausage and Omelette Breakfast Baguette">Add</button></td></tr>
+<tr data-i="11"><td>Omelette Breakfast Baguette</td><td>£3.55</td><td>441 kcal</td><td><button type="button" class="mp-add" data-i="11" aria-label="Add Omelette Breakfast Baguette">Add</button></td></tr>
+<tr data-i="12"><td>Bacon and Cheese Wrap</td><td>£2.75</td><td>358 kcal</td><td><button type="button" class="mp-add" data-i="12" aria-label="Add Bacon and Cheese Wrap">Add</button></td></tr>
+<tr data-i="13"><td>Hash Brown (2 pack)</td><td>£1.60</td><td>154 kcal</td><td><button type="button" class="mp-add" data-i="13" aria-label="Add Hash Brown (2 pack)">Add</button></td></tr>
+<tr data-i="14"><td>Simply Creamy Porridge (Ready to eat)</td><td>£1.75</td><td>249 kcal</td><td><button type="button" class="mp-add" data-i="14" aria-label="Add Simply Creamy Porridge (Ready to eat)">Add</button></td></tr>
+<tr data-i="15"><td>Golden Syrup Flavour Porridge (Ready to eat)</td><td>£1.75</td><td>249 kcal</td><td><button type="button" class="mp-add" data-i="15" aria-label="Add Golden Syrup Flavour Porridge (Ready to eat)">Add</button></td></tr>
+<tr data-i="16"><td>Apple &amp; Cinnamon Flavour Porridge (Ready to eat)</td><td>£1.75</td><td>232 kcal</td><td><button type="button" class="mp-add" data-i="16" aria-label="Add Apple &amp; Cinnamon Flavour Porridge (Ready to eat)">Add</button></td></tr>
+<tr data-i="17"><td>Pain au Chocolat</td><td>£1.60</td><td>299 kcal</td><td><button type="button" class="mp-add" data-i="17" aria-label="Add Pain au Chocolat">Add</button></td></tr>
+<tr data-i="18"><td>All Butter Croissant</td><td>£1.50</td><td>292 kcal</td><td><button type="button" class="mp-add" data-i="18" aria-label="Add All Butter Croissant">Add</button></td></tr>
+</tbody></table></div>
+<h3>Bakes &amp; Savouries</h3>
+                <div style="overflow-x:auto"><table class="mp-table"><thead><tr><th>Item</th><th>Price</th><th>Calories</th><th></th></tr></thead><tbody>
+<tr data-i="19"><td>Sausage Roll</td><td>£1.40</td><td>347 kcal</td><td><button type="button" class="mp-add" data-i="19" aria-label="Add Sausage Roll">Add</button></td></tr>
+<tr data-i="20"><td>Vegan Roll Pork-Free</td><td>£1.40</td><td>308 kcal</td><td><button type="button" class="mp-add" data-i="20" aria-label="Add Vegan Roll Pork-Free">Add</button></td></tr>
+<tr data-i="21"><td>Steak Bake</td><td>£2.35</td><td>411 kcal</td><td><button type="button" class="mp-add" data-i="21" aria-label="Add Steak Bake">Add</button></td></tr>
+<tr data-i="22"><td>Chicken Bake</td><td>£2.30</td><td>420 kcal</td><td><button type="button" class="mp-add" data-i="22" aria-label="Add Chicken Bake">Add</button></td></tr>
+<tr data-i="23"><td>Corned Beef Bake</td><td>£2.30</td><td>417 kcal</td><td><button type="button" class="mp-add" data-i="23" aria-label="Add Corned Beef Bake">Add</button></td></tr>
+<tr data-i="24"><td>Cheese &amp; Onion Bake</td><td>£2.20</td><td>436 kcal</td><td><button type="button" class="mp-add" data-i="24" aria-label="Add Cheese &amp; Onion Bake">Add</button></td></tr>
+<tr data-i="25"><td>Vegetable Bake</td><td>£2.20</td><td>430 kcal</td><td><button type="button" class="mp-add" data-i="25" aria-label="Add Vegetable Bake">Add</button></td></tr>
+<tr data-i="26"><td>Sausage, Bean &amp; Cheese Melt</td><td>£2.30</td><td>456 kcal</td><td><button type="button" class="mp-add" data-i="26" aria-label="Add Sausage, Bean &amp; Cheese Melt">Add</button></td></tr>
+<tr data-i="27"><td>Sausage Roll (multipack)</td><td>£4.15</td><td>1388 kcal</td><td><button type="button" class="mp-add" data-i="27" aria-label="Add Sausage Roll (multipack)">Add</button></td></tr>
+<tr data-i="28"><td>Salt &amp; Chilli Chicken Roll</td><td>£1.40</td><td>309 kcal</td><td><button type="button" class="mp-add" data-i="28" aria-label="Add Salt &amp; Chilli Chicken Roll">Add</button></td></tr>
+<tr data-i="29"><td>Festive Bake (New &amp; Improved Recipe)</td><td>£2.65</td><td>450 kcal</td><td><button type="button" class="mp-add" data-i="29" aria-label="Add Festive Bake (New &amp; Improved Recipe)">Add</button></td></tr>
+<tr data-i="30"><td>Garlic &amp; Herb Dip</td><td>£0.70</td><td>128 kcal</td><td><button type="button" class="mp-add" data-i="30" aria-label="Add Garlic &amp; Herb Dip">Add</button></td></tr>
+<tr data-i="31"><td>Smoky BBQ Dip</td><td>£0.70</td><td>77 kcal</td><td><button type="button" class="mp-add" data-i="31" aria-label="Add Smoky BBQ Dip">Add</button></td></tr>
+<tr data-i="32"><td>Buffalo Dip Pot</td><td>£0.70</td><td>64 kcal</td><td><button type="button" class="mp-add" data-i="32" aria-label="Add Buffalo Dip Pot">Add</button></td></tr>
+<tr data-i="33"><td>Hot Honey Dip Pot</td><td>£0.70</td><td>62 kcal</td><td><button type="button" class="mp-add" data-i="33" aria-label="Add Hot Honey Dip Pot">Add</button></td></tr>
+<tr data-i="34"><td>Heinz Tomato Ketchup Dip Pot</td><td>£0.55</td><td>26 kcal</td><td><button type="button" class="mp-add" data-i="34" aria-label="Add Heinz Tomato Ketchup Dip Pot">Add</button></td></tr>
+<tr data-i="35"><td>Heinz BBQ Sauce Dip Pot</td><td>£0.55</td><td>35 kcal</td><td><button type="button" class="mp-add" data-i="35" aria-label="Add Heinz BBQ Sauce Dip Pot">Add</button></td></tr>
+<tr data-i="36"><td>Heinz Sweet Chilli Dip Pot</td><td>£0.55</td><td>47 kcal</td><td><button type="button" class="mp-add" data-i="36" aria-label="Add Heinz Sweet Chilli Dip Pot">Add</button></td></tr>
+<tr data-i="37"><td>Mexican Chicken Oval Bite</td><td>£3.80</td><td>462 kcal</td><td><button type="button" class="mp-add" data-i="37" aria-label="Add Mexican Chicken Oval Bite">Add</button></td></tr>
+</tbody></table></div>
+<h3>Sandwiches &amp; Hot Food</h3>
+                <div style="overflow-x:auto"><table class="mp-table"><thead><tr><th>Item</th><th>Price</th><th>Calories</th><th></th></tr></thead><tbody>
+<tr data-i="38"><td>Roast Chicken Mayonnaise Baguette</td><td>£3.80</td><td>458 kcal</td><td><button type="button" class="mp-add" data-i="38" aria-label="Add Roast Chicken Mayonnaise Baguette">Add</button></td></tr>
+<tr data-i="39"><td>Ham and Cheese Baguette</td><td>£3.90</td><td>482 kcal</td><td><button type="button" class="mp-add" data-i="39" aria-label="Add Ham and Cheese Baguette">Add</button></td></tr>
+<tr data-i="40"><td>Mexican Chicken Baguette</td><td>£3.90</td><td>492 kcal</td><td><button type="button" class="mp-add" data-i="40" aria-label="Add Mexican Chicken Baguette">Add</button></td></tr>
+<tr data-i="41"><td>Roast Chicken and Bacon Club Baguette</td><td>£3.90</td><td>457 kcal</td><td><button type="button" class="mp-add" data-i="41" aria-label="Add Roast Chicken and Bacon Club Baguette">Add</button></td></tr>
+<tr data-i="42"><td>Tuna Crunch Baguette</td><td>£3.90</td><td>413 kcal</td><td><button type="button" class="mp-add" data-i="42" aria-label="Add Tuna Crunch Baguette">Add</button></td></tr>
+<tr data-i="43"><td>Tandoori Chicken Baguette</td><td>£3.80</td><td>459 kcal</td><td><button type="button" class="mp-add" data-i="43" aria-label="Add Tandoori Chicken Baguette">Add</button></td></tr>
+<tr data-i="44"><td>Mature Cheddar Cheese Salad Baguette</td><td>£3.80</td><td>441 kcal</td><td><button type="button" class="mp-add" data-i="44" aria-label="Add Mature Cheddar Cheese Salad Baguette">Add</button></td></tr>
+<tr data-i="45"><td>Roast Chicken Salad Roll</td><td>£3.55</td><td>357 kcal</td><td><button type="button" class="mp-add" data-i="45" aria-label="Add Roast Chicken Salad Roll">Add</button></td></tr>
+<tr data-i="46"><td>Roast Chicken Salad Sandwich</td><td>£3.00</td><td>349 kcal</td><td><button type="button" class="mp-add" data-i="46" aria-label="Add Roast Chicken Salad Sandwich">Add</button></td></tr>
+<tr data-i="47"><td>Cheese Sandwich</td><td>£1.60</td><td>308 kcal</td><td><button type="button" class="mp-add" data-i="47" aria-label="Add Cheese Sandwich">Add</button></td></tr>
+<tr data-i="48"><td>Ham Sandwich</td><td>£1.60</td><td>258 kcal</td><td><button type="button" class="mp-add" data-i="48" aria-label="Add Ham Sandwich">Add</button></td></tr>
+<tr data-i="49"><td>Tomato &amp; Mozzarella Pasta</td><td>£3.80</td><td>522 kcal</td><td><button type="button" class="mp-add" data-i="49" aria-label="Add Tomato &amp; Mozzarella Pasta">Add</button></td></tr>
+<tr data-i="50"><td>BBQ Chicken &amp; Bacon Pasta</td><td>£3.80</td><td>487 kcal</td><td><button type="button" class="mp-add" data-i="50" aria-label="Add BBQ Chicken &amp; Bacon Pasta">Add</button></td></tr>
+<tr data-i="51"><td>Chicken Caesar Salad with Egg</td><td>£4.45</td><td>454 kcal</td><td><button type="button" class="mp-add" data-i="51" aria-label="Add Chicken Caesar Salad with Egg">Add</button></td></tr>
+<tr data-i="52"><td>Mexican Chicken Flatbread</td><td>£3.80</td><td>374 kcal</td><td><button type="button" class="mp-add" data-i="52" aria-label="Add Mexican Chicken Flatbread">Add</button></td></tr>
+<tr data-i="53"><td>Roast Chicken &amp; Honey Mustard Mayo Oval Bite</td><td>£3.80</td><td>411 kcal</td><td><button type="button" class="mp-add" data-i="53" aria-label="Add Roast Chicken &amp; Honey Mustard Mayo Oval Bite">Add</button></td></tr>
+<tr data-i="54"><td>Mature Cheddar Cheese Ploughmans Oval Bite</td><td>£3.80</td><td>456 kcal</td><td><button type="button" class="mp-add" data-i="54" aria-label="Add Mature Cheddar Cheese Ploughmans Oval Bite">Add</button></td></tr>
+<tr data-i="55"><td>Tuna Crunch Roll</td><td>£3.55</td><td>318 kcal</td><td><button type="button" class="mp-add" data-i="55" aria-label="Add Tuna Crunch Roll">Add</button></td></tr>
+<tr data-i="56"><td>Honey Roast Ham and Egg Salad Roll</td><td>£3.55</td><td>333 kcal</td><td><button type="button" class="mp-add" data-i="56" aria-label="Add Honey Roast Ham and Egg Salad Roll">Add</button></td></tr>
+<tr data-i="57"><td>Tuna Mayonnaise &amp; Cucumber Sandwich</td><td>£2.55</td><td>333 kcal</td><td><button type="button" class="mp-add" data-i="57" aria-label="Add Tuna Mayonnaise &amp; Cucumber Sandwich">Add</button></td></tr>
+<tr data-i="58"><td>Free Range Egg Mayo Sandwich</td><td>£2.55</td><td>358 kcal</td><td><button type="button" class="mp-add" data-i="58" aria-label="Add Free Range Egg Mayo Sandwich">Add</button></td></tr>
+</tbody></table></div>
+<h3>Sweet Treats</h3>
+                <div style="overflow-x:auto"><table class="mp-table"><thead><tr><th>Item</th><th>Price</th><th>Calories</th><th></th></tr></thead><tbody>
+<tr data-i="59"><td>Glazed Ring Doughnut</td><td>£1.20</td><td>204 kcal</td><td><button type="button" class="mp-add" data-i="59" aria-label="Add Glazed Ring Doughnut">Add</button></td></tr>
+<tr data-i="60"><td>Glazed Ring Doughnut (2 pack)</td><td>£1.90</td><td>408 kcal</td><td><button type="button" class="mp-add" data-i="60" aria-label="Add Glazed Ring Doughnut (2 pack)">Add</button></td></tr>
+<tr data-i="61"><td>Jam Doughnut</td><td>£1.15</td><td>236 kcal</td><td><button type="button" class="mp-add" data-i="61" aria-label="Add Jam Doughnut">Add</button></td></tr>
+<tr data-i="62"><td>Jam Doughnut (4 pack)</td><td>£2.95</td><td>236 kcal</td><td><button type="button" class="mp-add" data-i="62" aria-label="Add Jam Doughnut (4 pack)">Add</button></td></tr>
+<tr data-i="63"><td>Caramel Custard Doughnut (New Recipe)</td><td>£1.45</td><td>283 kcal</td><td><button type="button" class="mp-add" data-i="63" aria-label="Add Caramel Custard Doughnut (New Recipe)">Add</button></td></tr>
+<tr data-i="64"><td>Sugar Strand Doughnut</td><td>£1.35</td><td>224 kcal</td><td><button type="button" class="mp-add" data-i="64" aria-label="Add Sugar Strand Doughnut">Add</button></td></tr>
+<tr data-i="65"><td>Sweet Mince Pie Roll</td><td>£1.05</td><td>354 kcal</td><td><button type="button" class="mp-add" data-i="65" aria-label="Add Sweet Mince Pie Roll">Add</button></td></tr>
+<tr data-i="66"><td>Pineapple Fruit Pot</td><td>£1.45</td><td>55 kcal</td><td><button type="button" class="mp-add" data-i="66" aria-label="Add Pineapple Fruit Pot">Add</button></td></tr>
+<tr data-i="67"><td>Pink Jammie Doughnut</td><td>£1.45</td><td>309 kcal</td><td><button type="button" class="mp-add" data-i="67" aria-label="Add Pink Jammie Doughnut">Add</button></td></tr>
+<tr data-i="68"><td>Millionaire&#x27;s Doughnut</td><td>£1.60</td><td>332 kcal</td><td><button type="button" class="mp-add" data-i="68" aria-label="Add Millionaire&#x27;s Doughnut">Add</button></td></tr>
+<tr data-i="69"><td>Vanilla Custard Cream Doughnut</td><td>£1.45</td><td>243 kcal</td><td><button type="button" class="mp-add" data-i="69" aria-label="Add Vanilla Custard Cream Doughnut">Add</button></td></tr>
+<tr data-i="70"><td>Double Chocolate Doughnut</td><td>£1.45</td><td>305 kcal</td><td><button type="button" class="mp-add" data-i="70" aria-label="Add Double Chocolate Doughnut">Add</button></td></tr>
+<tr data-i="71"><td>Yum Yum</td><td>£1.20</td><td>310 kcal</td><td><button type="button" class="mp-add" data-i="71" aria-label="Add Yum Yum">Add</button></td></tr>
+<tr data-i="72"><td>Sweet Mince Pie 6pk</td><td>£2.75</td><td>282 kcal</td><td><button type="button" class="mp-add" data-i="72" aria-label="Add Sweet Mince Pie 6pk">Add</button></td></tr>
+<tr data-i="73"><td>White Chocolate Gingerbread Cookie</td><td>£1.80</td><td>422 kcal</td><td><button type="button" class="mp-add" data-i="73" aria-label="Add White Chocolate Gingerbread Cookie">Add</button></td></tr>
+<tr data-i="74"><td>Spooky Bun</td><td>£1.20</td><td>198 kcal</td><td><button type="button" class="mp-add" data-i="74" aria-label="Add Spooky Bun">Add</button></td></tr>
+<tr data-i="75"><td>Spooky Bun (4 pack)</td><td>£3.45</td><td>196 kcal</td><td><button type="button" class="mp-add" data-i="75" aria-label="Add Spooky Bun (4 pack)">Add</button></td></tr>
+<tr data-i="76"><td>Christmas Mini Caramel Shortbreads</td><td>£2.65</td><td>97 kcal</td><td><button type="button" class="mp-add" data-i="76" aria-label="Add Christmas Mini Caramel Shortbreads">Add</button></td></tr>
+<tr data-i="77"><td>Pumpkin Biscuit</td><td>£1.45</td><td>220 kcal</td><td><button type="button" class="mp-add" data-i="77" aria-label="Add Pumpkin Biscuit">Add</button></td></tr>
+<tr data-i="78"><td>Bavarian Slice</td><td>£1.70</td><td>376 kcal</td><td><button type="button" class="mp-add" data-i="78" aria-label="Add Bavarian Slice">Add</button></td></tr>
+<tr data-i="79"><td>Cream Iced Finger</td><td>£1.70</td><td>372 kcal</td><td><button type="button" class="mp-add" data-i="79" aria-label="Add Cream Iced Finger">Add</button></td></tr>
+<tr data-i="80"><td>Yum Yum (2 pack)</td><td>£1.90</td><td>619 kcal</td><td><button type="button" class="mp-add" data-i="80" aria-label="Add Yum Yum (2 pack)">Add</button></td></tr>
+<tr data-i="81"><td>Belgian Bun</td><td>£1.50</td><td>374 kcal</td><td><button type="button" class="mp-add" data-i="81" aria-label="Add Belgian Bun">Add</button></td></tr>
+<tr data-i="82"><td>Belgian Buns (2 pack)</td><td>£2.20</td><td>371 kcal</td><td><button type="button" class="mp-add" data-i="82" aria-label="Add Belgian Buns (2 pack)">Add</button></td></tr>
+<tr data-i="83"><td>Cream Éclair</td><td>£1.70</td><td>323 kcal</td><td><button type="button" class="mp-add" data-i="83" aria-label="Add Cream Éclair">Add</button></td></tr>
+<tr data-i="84"><td>Custard Slice</td><td>£1.70</td><td>317 kcal</td><td><button type="button" class="mp-add" data-i="84" aria-label="Add Custard Slice">Add</button></td></tr>
+<tr data-i="85"><td>Milk Chocolate Cookie</td><td>£1.40</td><td>343 kcal</td><td><button type="button" class="mp-add" data-i="85" aria-label="Add Milk Chocolate Cookie">Add</button></td></tr>
+<tr data-i="86"><td>Triple Chocolate Cookie</td><td>£1.40</td><td>333 kcal</td><td><button type="button" class="mp-add" data-i="86" aria-label="Add Triple Chocolate Cookie">Add</button></td></tr>
+<tr data-i="87"><td>Jammy Heart Biscuit</td><td>£1.45</td><td>271 kcal</td><td><button type="button" class="mp-add" data-i="87" aria-label="Add Jammy Heart Biscuit">Add</button></td></tr>
+<tr data-i="88"><td>Gingerbread Man</td><td>£1.20</td><td>176 kcal</td><td><button type="button" class="mp-add" data-i="88" aria-label="Add Gingerbread Man">Add</button></td></tr>
+<tr data-i="89"><td>Triple Chocolate Muffin</td><td>£1.65</td><td>450 kcal</td><td><button type="button" class="mp-add" data-i="89" aria-label="Add Triple Chocolate Muffin">Add</button></td></tr>
+<tr data-i="90"><td>Chocolate Brownie Bar</td><td>£1.60</td><td>215 kcal</td><td><button type="button" class="mp-add" data-i="90" aria-label="Add Chocolate Brownie Bar">Add</button></td></tr>
+<tr data-i="91"><td>Caramel Shortbread (4 pack)</td><td>£3.30</td><td>294 kcal</td><td><button type="button" class="mp-add" data-i="91" aria-label="Add Caramel Shortbread (4 pack)">Add</button></td></tr>
+<tr data-i="92"><td>Christmas Slice</td><td>£1.60</td><td>417 kcal</td><td><button type="button" class="mp-add" data-i="92" aria-label="Add Christmas Slice">Add</button></td></tr>
+<tr data-i="93"><td>Apple &amp; Strawberry Fruit Pot</td><td>£1.45</td><td>43 kcal</td><td><button type="button" class="mp-add" data-i="93" aria-label="Add Apple &amp; Strawberry Fruit Pot">Add</button></td></tr>
+<tr data-i="94"><td>Fat Free Greek Style Yoghurt with Strawberry Compote</td><td>£1.70</td><td>114 kcal</td><td><button type="button" class="mp-add" data-i="94" aria-label="Add Fat Free Greek Style Yoghurt with Strawberry Compote">Add</button></td></tr>
+</tbody></table></div>
+
+            </section>
+
+            <section class="content-section">
+                <h2>Ideas to Get You Started</h2>
+                <ul style="line-height: 2; margin-left: 2rem;">
+                    <li><strong>Lunch under £4:</strong> Steak Bake (£2.35) + Glazed Ring Doughnut (£1.20) = £3.55, 615 kcal.</li>
+                    <li><strong>Lighter lunch under 500 kcal:</strong> Ham Sandwich (258 kcal) + Pineapple Fruit Pot (55 kcal) + Gingerbread Man (176 kcal) = 489 kcal, £4.25.</li>
+                    <li><strong>Breakfast under 400 kcal:</strong> Bacon Breakfast Roll (321 kcal) + Apple &amp; Strawberry Fruit Pot (43 kcal) = 364 kcal, £4.20.</li>
+                </ul>
+                <p>Not sure what to pick? See which items give the most for your money on our <a href="../best-value/">best value page</a>, or check the <a href="../nutrition/">nutrition guide</a>.</p>
+            </section>
+
+            <section class="content-section">
+                <h2>How the Planner Works</h2>
+                <p>The planner adds up the listed price and calories for each item you choose. Drinks are not included because hot drink calories depend on size and milk. Meal deals are left out too, because their price depends on which items you pick; compare them on the <a href="../prices/">price list</a>. Your order is not saved or sent anywhere: it stays in your browser and disappears when you close the page.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Menu Categories</h3>
+                    <ul>
+                        <li><a href="../breakfast/">Breakfast Menu</a></li>
+                        <li><a href="../bakes/">Bakes & Savouries</a></li>
+                        <li><a href="../sandwiches/">Sandwiches</a></li>
+                        <li><a href="../sweet-treats/">Sweet Treats</a></li>
+                        <li><a href="../vegan/">Vegan Options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Information</h3>
+                    <ul>
+                        <li><a href="../prices/">Menu Prices</a></li>
+                        <li><a href="../nutrition/">Nutritional Information</a></li>
+                        <li><a href="../meal-planner/">Meal Planner</a></li>
+                        <li><a href="../best-value/">Best Value Guide</a></li>
+                        <li><a href="../drinks/">Coffee &amp; Drinks Prices</a></li>
+                        <li><a href="../locations/">Find a Greggs</a></li>
+                        <li><a href="../about/">About This Site</a></li>
+                        <li><a href="../logo-history/">Logo History</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="../privacy/">Privacy Policy</a></li>
+                        <li><a href="../disclaimer/">Disclaimer</a></li>
+                        <li><a href="../contact/">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 - greggs-menu.com - An unofficial fan-made guide. Not affiliated with Greggs plc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuToggle.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuToggle.classList.remove('active');
+            });
+        });
+    </script>
+<style>
+.mp-panel{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:1rem}
+.mp-controls{display:flex;flex-direction:column;gap:.75rem}
+.mp-controls label{display:flex;flex-direction:column;font-weight:600;gap:.25rem}
+.mp-controls input{padding:.5rem;border:1px solid var(--border-color);border-radius:6px;font-size:1rem}
+.mp-basket{background:var(--light-blue);border-radius:8px;padding:1rem}
+.mp-basket ul{list-style:none;margin:0 0 .5rem;padding:0}
+.mp-basket li{display:flex;justify-content:space-between;gap:.5rem;padding:.25rem 0;border-bottom:1px solid var(--border-color)}
+.mp-total{font-size:1.25rem;font-weight:700;color:var(--dark-blue)}
+.mp-remaining{color:var(--text-light)}
+.mp-over{color:#c62828;font-weight:600}
+.mp-add,#mp-clear,.mp-rm{background:var(--primary-blue);color:#fff;border:0;border-radius:6px;padding:.35rem .8rem;cursor:pointer}
+.mp-rm{background:transparent;color:#c62828;padding:0 .3rem}
+#mp-clear{background:var(--dark-grey)}
+.mp-table tr.mp-dim{opacity:.4}
+@media (max-width:768px){.mp-panel{grid-template-columns:1fr}.mp-basket{position:sticky;bottom:0}}
+</style>
+<script>
+(function(){
+var items=[{"n": "Sausage Breakfast Roll", "p": 2.75, "k": 377, "c": "Breakfast"}, {"n": "Bacon and Sausage Breakfast Roll", "p": 3.05, "k": 405, "c": "Breakfast"}, {"n": "Bacon and Omelette Breakfast Roll", "p": 3.05, "k": 363, "c": "Breakfast"}, {"n": "Sausage and Omelette Breakfast Roll", "p": 3.05, "k": 395, "c": "Breakfast"}, {"n": "Omelette Breakfast Roll", "p": 2.75, "k": 352, "c": "Breakfast"}, {"n": "Bacon Breakfast Roll", "p": 2.75, "k": 321, "c": "Breakfast"}, {"n": "Bacon Breakfast Baguette", "p": 3.55, "k": 462, "c": "Breakfast"}, {"n": "Sausage Breakfast Baguette", "p": 3.55, "k": 543, "c": "Breakfast"}, {"n": "Bacon and Sausage Breakfast Baguette", "p": 3.9, "k": 550, "c": "Breakfast"}, {"n": "Bacon and Omelette Breakfast Baguette", "p": 3.9, "k": 504, "c": "Breakfast"}, {"n": "Sausage and Omelette Breakfast Baguette", "p": 3.9, "k": 557, "c": "Breakfast"}, {"n": "Omelette Breakfast Baguette", "p": 3.55, "k": 441, "c": "Breakfast"}, {"n": "Bacon and Cheese Wrap", "p": 2.75, "k": 358, "c": "Breakfast"}, {"n": "Hash Brown (2 pack)", "p": 1.6, "k": 154, "c": "Breakfast"}, {"n": "Simply Creamy Porridge (Ready to eat)", "p": 1.75, "k": 249, "c": "Breakfast"}, {"n": "Golden Syrup Flavour Porridge (Ready to eat)", "p": 1.75, "k": 249, "c": "Breakfast"}, {"n": "Apple & Cinnamon Flavour Porridge (Ready to eat)", "p": 1.75, "k": 232, "c": "Breakfast"}, {"n": "Pain au Chocolat", "p": 1.6, "k": 299, "c": "Breakfast"}, {"n": "All Butter Croissant", "p": 1.5, "k": 292, "c": "Breakfast"}, {"n": "Sausage Roll", "p": 1.4, "k": 347, "c": "Bakes & Savouries"}, {"n": "Vegan Roll Pork-Free", "p": 1.4, "k": 308, "c": "Bakes & Savouries"}, {"n": "Steak Bake", "p": 2.35, "k": 411, "c": "Bakes & Savouries"}, {"n": "Chicken Bake", "p": 2.3, "k": 420, "c": "Bakes & Savouries"}, {"n": "Corned Beef Bake", "p": 2.3, "k": 417, "c": "Bakes & Savouries"}, {"n": "Cheese & Onion Bake", "p": 2.2, "k": 436, "c": "Bakes & Savouries"}, {"n": "Vegetable Bake", "p": 2.2, "k": 430, "c": "Bakes & Savouries"}, {"n": "Sausage, Bean & Cheese Melt", "p": 2.3, "k": 456, "c": "Bakes & Savouries"}, {"n": "Sausage Roll (multipack)", "p": 4.15, "k": 1388, "c": "Bakes & Savouries"}, {"n": "Salt & Chilli Chicken Roll", "p": 1.4, "k": 309, "c": "Bakes & Savouries"}, {"n": "Festive Bake (New & Improved Recipe)", "p": 2.65, "k": 450, "c": "Bakes & Savouries"}, {"n": "Garlic & Herb Dip", "p": 0.7, "k": 128, "c": "Bakes & Savouries"}, {"n": "Smoky BBQ Dip", "p": 0.7, "k": 77, "c": "Bakes & Savouries"}, {"n": "Buffalo Dip Pot", "p": 0.7, "k": 64, "c": "Bakes & Savouries"}, {"n": "Hot Honey Dip Pot", "p": 0.7, "k": 62, "c": "Bakes & Savouries"}, {"n": "Heinz Tomato Ketchup Dip Pot", "p": 0.55, "k": 26, "c": "Bakes & Savouries"}, {"n": "Heinz BBQ Sauce Dip Pot", "p": 0.55, "k": 35, "c": "Bakes & Savouries"}, {"n": "Heinz Sweet Chilli Dip Pot", "p": 0.55, "k": 47, "c": "Bakes & Savouries"}, {"n": "Mexican Chicken Oval Bite", "p": 3.8, "k": 462, "c": "Bakes & Savouries"}, {"n": "Roast Chicken Mayonnaise Baguette", "p": 3.8, "k": 458, "c": "Sandwiches & Hot Food"}, {"n": "Ham and Cheese Baguette", "p": 3.9, "k": 482, "c": "Sandwiches & Hot Food"}, {"n": "Mexican Chicken Baguette", "p": 3.9, "k": 492, "c": "Sandwiches & Hot Food"}, {"n": "Roast Chicken and Bacon Club Baguette", "p": 3.9, "k": 457, "c": "Sandwiches & Hot Food"}, {"n": "Tuna Crunch Baguette", "p": 3.9, "k": 413, "c": "Sandwiches & Hot Food"}, {"n": "Tandoori Chicken Baguette", "p": 3.8, "k": 459, "c": "Sandwiches & Hot Food"}, {"n": "Mature Cheddar Cheese Salad Baguette", "p": 3.8, "k": 441, "c": "Sandwiches & Hot Food"}, {"n": "Roast Chicken Salad Roll", "p": 3.55, "k": 357, "c": "Sandwiches & Hot Food"}, {"n": "Roast Chicken Salad Sandwich", "p": 3.0, "k": 349, "c": "Sandwiches & Hot Food"}, {"n": "Cheese Sandwich", "p": 1.6, "k": 308, "c": "Sandwiches & Hot Food"}, {"n": "Ham Sandwich", "p": 1.6, "k": 258, "c": "Sandwiches & Hot Food"}, {"n": "Tomato & Mozzarella Pasta", "p": 3.8, "k": 522, "c": "Sandwiches & Hot Food"}, {"n": "BBQ Chicken & Bacon Pasta", "p": 3.8, "k": 487, "c": "Sandwiches & Hot Food"}, {"n": "Chicken Caesar Salad with Egg", "p": 4.45, "k": 454, "c": "Sandwiches & Hot Food"}, {"n": "Mexican Chicken Flatbread", "p": 3.8, "k": 374, "c": "Sandwiches & Hot Food"}, {"n": "Roast Chicken & Honey Mustard Mayo Oval Bite", "p": 3.8, "k": 411, "c": "Sandwiches & Hot Food"}, {"n": "Mature Cheddar Cheese Ploughmans Oval Bite", "p": 3.8, "k": 456, "c": "Sandwiches & Hot Food"}, {"n": "Tuna Crunch Roll", "p": 3.55, "k": 318, "c": "Sandwiches & Hot Food"}, {"n": "Honey Roast Ham and Egg Salad Roll", "p": 3.55, "k": 333, "c": "Sandwiches & Hot Food"}, {"n": "Tuna Mayonnaise & Cucumber Sandwich", "p": 2.55, "k": 333, "c": "Sandwiches & Hot Food"}, {"n": "Free Range Egg Mayo Sandwich", "p": 2.55, "k": 358, "c": "Sandwiches & Hot Food"}, {"n": "Glazed Ring Doughnut", "p": 1.2, "k": 204, "c": "Sweet Treats"}, {"n": "Glazed Ring Doughnut (2 pack)", "p": 1.9, "k": 408, "c": "Sweet Treats"}, {"n": "Jam Doughnut", "p": 1.15, "k": 236, "c": "Sweet Treats"}, {"n": "Jam Doughnut (4 pack)", "p": 2.95, "k": 236, "c": "Sweet Treats"}, {"n": "Caramel Custard Doughnut (New Recipe)", "p": 1.45, "k": 283, "c": "Sweet Treats"}, {"n": "Sugar Strand Doughnut", "p": 1.35, "k": 224, "c": "Sweet Treats"}, {"n": "Sweet Mince Pie Roll", "p": 1.05, "k": 354, "c": "Sweet Treats"}, {"n": "Pineapple Fruit Pot", "p": 1.45, "k": 55, "c": "Sweet Treats"}, {"n": "Pink Jammie Doughnut", "p": 1.45, "k": 309, "c": "Sweet Treats"}, {"n": "Millionaire's Doughnut", "p": 1.6, "k": 332, "c": "Sweet Treats"}, {"n": "Vanilla Custard Cream Doughnut", "p": 1.45, "k": 243, "c": "Sweet Treats"}, {"n": "Double Chocolate Doughnut", "p": 1.45, "k": 305, "c": "Sweet Treats"}, {"n": "Yum Yum", "p": 1.2, "k": 310, "c": "Sweet Treats"}, {"n": "Sweet Mince Pie 6pk", "p": 2.75, "k": 282, "c": "Sweet Treats"}, {"n": "White Chocolate Gingerbread Cookie", "p": 1.8, "k": 422, "c": "Sweet Treats"}, {"n": "Spooky Bun", "p": 1.2, "k": 198, "c": "Sweet Treats"}, {"n": "Spooky Bun (4 pack)", "p": 3.45, "k": 196, "c": "Sweet Treats"}, {"n": "Christmas Mini Caramel Shortbreads", "p": 2.65, "k": 97, "c": "Sweet Treats"}, {"n": "Pumpkin Biscuit", "p": 1.45, "k": 220, "c": "Sweet Treats"}, {"n": "Bavarian Slice", "p": 1.7, "k": 376, "c": "Sweet Treats"}, {"n": "Cream Iced Finger", "p": 1.7, "k": 372, "c": "Sweet Treats"}, {"n": "Yum Yum (2 pack)", "p": 1.9, "k": 619, "c": "Sweet Treats"}, {"n": "Belgian Bun", "p": 1.5, "k": 374, "c": "Sweet Treats"}, {"n": "Belgian Buns (2 pack)", "p": 2.2, "k": 371, "c": "Sweet Treats"}, {"n": "Cream Éclair", "p": 1.7, "k": 323, "c": "Sweet Treats"}, {"n": "Custard Slice", "p": 1.7, "k": 317, "c": "Sweet Treats"}, {"n": "Milk Chocolate Cookie", "p": 1.4, "k": 343, "c": "Sweet Treats"}, {"n": "Triple Chocolate Cookie", "p": 1.4, "k": 333, "c": "Sweet Treats"}, {"n": "Jammy Heart Biscuit", "p": 1.45, "k": 271, "c": "Sweet Treats"}, {"n": "Gingerbread Man", "p": 1.2, "k": 176, "c": "Sweet Treats"}, {"n": "Triple Chocolate Muffin", "p": 1.65, "k": 450, "c": "Sweet Treats"}, {"n": "Chocolate Brownie Bar", "p": 1.6, "k": 215, "c": "Sweet Treats"}, {"n": "Caramel Shortbread (4 pack)", "p": 3.3, "k": 294, "c": "Sweet Treats"}, {"n": "Christmas Slice", "p": 1.6, "k": 417, "c": "Sweet Treats"}, {"n": "Apple & Strawberry Fruit Pot", "p": 1.45, "k": 43, "c": "Sweet Treats"}, {"n": "Fat Free Greek Style Yoghurt with Strawberry Compote", "p": 1.7, "k": 114, "c": "Sweet Treats"}];
+var basket=[];
+var $=function(id){return document.getElementById(id)};
+function fmt(p){return '\u00a3'+p.toFixed(2)}
+function render(){
+  var tp=0,tk=0,list=$('mp-list');list.innerHTML='';
+  basket.forEach(function(i,pos){var it=items[i];tp+=it.p;tk+=it.k;
+    var li=document.createElement('li');li.textContent=it.n+' ('+fmt(it.p)+', '+it.k+' kcal)';
+    var b=document.createElement('button');b.className='mp-rm';b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label','Remove '+it.n);
+    b.onclick=function(){basket.splice(pos,1);render()};li.appendChild(b);list.appendChild(li)});
+  if(!basket.length)list.innerHTML='<li class="mp-empty">Nothing added yet.</li>';
+  $('mp-total-p').textContent=fmt(tp);$('mp-total-k').textContent=tk+' kcal';
+  var B=parseFloat($('mp-budget').value),K=parseFloat($('mp-kcal').value),msg=[],rem=$('mp-remaining');rem.className='mp-remaining';
+  if(!isNaN(B)){var r=B-tp;msg.push(r>=0?fmt(r)+' left to spend':fmt(-r)+' over budget');if(r<0)rem.className+=' mp-over'}
+  if(!isNaN(K)){var rk=K-tk;msg.push(rk>=0?rk+' kcal left':(-rk)+' kcal over limit');if(rk<0)rem.className+=' mp-over'}
+  rem.textContent=msg.join(' \u2022 ');
+  var q=$('mp-search').value.toLowerCase();
+  document.querySelectorAll('.mp-table tbody tr').forEach(function(tr){var it=items[tr.dataset.i];
+    tr.style.display=it.n.toLowerCase().indexOf(q)>-1?'':'none';
+    var over=(!isNaN(B)&&tp+it.p>B)||(!isNaN(K)&&tk+it.k>K);tr.classList.toggle('mp-dim',over)});
+}
+document.querySelectorAll('.mp-add').forEach(function(b){b.onclick=function(){basket.push(+b.dataset.i);render()}});
+['mp-budget','mp-kcal','mp-search'].forEach(function(id){$(id).addEventListener('input',render)});
+$('mp-clear').onclick=function(){basket=[];render()};
+render();
+})();
+</script>
+</body>
+</html>
